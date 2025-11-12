@@ -1,0 +1,40 @@
+<div id="users" class="content-page">
+    <div class="page-header">
+        <h1>Gestion des Utilisateurs</h1>
+        <button class="btn btn-primary" onclick="showAddUserModal()">
+            <i class="fas fa-plus"></i> Ajouter Utilisateur
+        </button>
+    </div>
+
+    <div class="users-filters">
+        <input type="text" id="userSearch" placeholder="Rechercher un utilisateur...">
+        <select id="userRoleFilter">
+            <option value="">Tous les rôles</option>
+            <option value="admin">Administrateur</option>
+            <option value="manager">Responsable</option>
+            <option value="technician">Technicien</option>
+            <option value="user">Utilisateur</option>
+        </select>
+        <select id="userStatusFilter">
+            <option value="">Tous les statuts</option>
+            <option value="active">Actif</option>
+            <option value="inactive">Inactif</option>
+        </select>
+    </div>
+
+    <div class="users-grid">
+        <div class="user-section">
+            <h2>Utilisateurs Actifs</h2>
+            <div id="usersList" class="user-list">
+                <!-- Liste des utilisateurs -->
+            </div>
+        </div>
+        <div class="user-section">
+            <h2>Statistiques par Rôle</h2>
+            <div id="userStats" class="stats-container">
+                <!-- Statistiques des utilisateurs -->
+            </div>
+        </div>
+    </div>
+</div>
+

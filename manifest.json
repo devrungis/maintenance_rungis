@@ -1,0 +1,26 @@
+{
+  "name": "Application de Maintenance",
+  "short_name": "Maintenance",
+  "description": "Application de gestion de maintenance industrielle",
+  "start_url": "/index-mobile.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMzYjgyZjYiLz4KPHBhdGggZD0iTTk2IDQ4QzExMi41IDQ4IDEyNiA2MS41IDEyNiA3OFY5NEMxMjYgMTEwLjUgMTEyLjUgMTI0IDk2IDEyNEM3OS41IDEyNCA2NiAxMTAuNSA2NiA5NFY3OEM2NiA2MS41IDc5LjUgNDggOTYgNDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTI4IDE0NEg2NEM1Ny4zNzMxIDE0NCA1MiAxNDkuMzczIDUyIDE1NlYxNjBDNTIgMTY2LjYyNyA1Ny4zNzMxIDE3MiA2NCAxNzJIMTI4QzEzNC42MjcgMTcyIDE0MCAxNjYuNjI3IDE0MCAxNjBWMTU2QzE0MCAxNDkuMzczIDEzNC42MjcgMTQ0IDEyOCAxNDRaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiMzYjgyZjYiLz4KPHBhdGggZD0iTTI1NiAxMjhDMzAwIDEyOCAzMzYgMTY0IDMzNiAyMDhWMjUwQzMzNiAyOTQgMzAwIDMzMCAyNTYgMzMwQzIxMiAzMzAgMTc2IDI5NCAxNzYgMjUwVjIwOEMxNzYgMTY0IDIxMiAxMjggMjU2IDEyOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0zNDAgMzg0SDE3MkMxNTIuOTM3IDM4NCAxMzggMzk4LjkzNyAxMzggNDA4VjQyNEMxMzggNDMzLjA2MyAxNTIuOTM3IDQ0OCAxNzIgNDQ4SDM0MEMzNTkuMDYzIDQ0OCAzNzQgNDMzLjA2MyAzNzQgNDI0VjQwOEMzNzQgMzk4LjkzNyAzNTkuMDYzIDM4NCAzNDAgMzg0WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["productivity", "business"],
+  "lang": "fr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

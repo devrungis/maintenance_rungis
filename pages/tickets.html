@@ -1,0 +1,46 @@
+<div id="tickets" class="content-page">
+    <div class="page-header">
+        <h1>Gestion des Tickets</h1>
+        <button class="btn btn-primary" onclick="showAddTicketModal()">
+            <i class="fas fa-plus"></i> Nouveau Ticket
+        </button>
+    </div>
+
+    <div class="tickets-filters">
+        <input type="text" id="ticketSearch" placeholder="Rechercher un ticket...">
+        <select id="ticketStatusFilter">
+            <option value="">Tous les statuts</option>
+            <option value="open">Ouvert</option>
+            <option value="in_progress">En cours</option>
+            <option value="pending">En attente</option>
+            <option value="resolved">Résolu</option>
+            <option value="closed">Fermé</option>
+        </select>
+        <select id="ticketPriorityFilter">
+            <option value="">Toutes les priorités</option>
+            <option value="low">Faible</option>
+            <option value="medium">Moyenne</option>
+            <option value="high">Haute</option>
+            <option value="urgent">Urgente</option>
+        </select>
+        <select id="ticketAssigneeFilter">
+            <option value="">Tous les assignés</option>
+        </select>
+    </div>
+
+    <div class="tickets-grid">
+        <div class="ticket-section">
+            <h2>Tickets Actifs</h2>
+            <div id="activeTickets" class="ticket-list">
+                <!-- Tickets actifs -->
+            </div>
+        </div>
+        <div class="ticket-section">
+            <h2>Historique des Tickets</h2>
+            <div id="ticketHistory" class="ticket-list">
+                <!-- Historique des tickets -->
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,73 @@
+<div id="calendar" class="content-page">
+    <div class="page-header">
+        <h1>Calendrier de Maintenance</h1>
+        <div class="header-actions">
+            <button class="btn btn-secondary" onclick="showAddMaintenanceModal()">
+                <i class="fas fa-plus"></i> Programmer Maintenance
+            </button>
+            <button class="btn btn-primary" onclick="showAddUserScheduleModal()">
+                <i class="fas fa-user-plus"></i> Ajouter Planning
+            </button>
+        </div>
+    </div>
+
+    <div class="calendar-filters">
+        <select id="calendarView" onchange="changeCalendarView()">
+            <option value="month">Vue Mensuelle</option>
+            <option value="week">Vue Hebdomadaire</option>
+            <option value="day">Vue Quotidienne</option>
+        </select>
+        <select id="calendarUserFilter" onchange="filterCalendarByUser()">
+            <option value="all">Tous les utilisateurs</option>
+            <!-- Options générées dynamiquement -->
+        </select>
+        <select id="calendarEventFilter" onchange="filterCalendarByEvent()">
+            <option value="all">Tous les événements</option>
+            <option value="maintenance">Maintenances</option>
+            <option value="repair">Réparations</option>
+            <option value="ticket">Tickets</option>
+            <option value="vacation">Congés</option>
+            <option value="sick">Arrêts maladie</option>
+            <option value="holiday">Jours fériés</option>
+            <option value="weekend">Weekends</option>
+        </select>
+        <select id="calendarMachine">
+            <option value="">Toutes les machines</option>
+        </select>
+        <button class="btn btn-secondary" onclick="navigateCalendar('prev')">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="btn btn-secondary" onclick="navigateCalendar('next')">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <span id="calendarTitle">Décembre 2023</span>
+    </div>
+
+    <div class="calendar-container">
+        <div class="calendar-legend">
+            <h3>Légende des Utilisateurs</h3>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <div class="legend-color" style="background-color: #3b82f6;"></div>
+                    <span>Patrice Martin</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background-color: #10b981;"></div>
+                    <span>David Dubois</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background-color: #8b5cf6;"></div>
+                    <span>Sophie Leroy</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background-color: #f59e0b;"></div>
+                    <span>Thomas Bernard</span>
+                </div>
+            </div>
+        </div>
+        <div id="calendarGrid" class="calendar-grid">
+            <!-- Calendrier généré dynamiquement -->
+        </div>
+    </div>
+</div>
+

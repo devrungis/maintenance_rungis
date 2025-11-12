@@ -1,0 +1,68 @@
+<div id="dashboard" class="content-page active">
+    <div class="page-header">
+        <h1>Dashboard</h1>
+        <div class="header-actions">
+            <button class="btn btn-primary" onclick="showAddMachineModal()">
+                <i class="fas fa-plus"></i> Ajouter Machine
+            </button>
+        </div>
+    </div>
+    
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-cogs"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="totalMachines">0</h3>
+                <p>Total Machines</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-ticket-alt"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="openTickets">0</h3>
+                <p>Tickets Ouverts</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-bell"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="pendingMaintenance">0</h3>
+                <p>Maintenances en attente</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-tools"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="activeRepairs">0</h3>
+                <p>Réparations actives</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="completedMaintenance">0</h3>
+                <p>Maintenances terminées</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="stat-content">
+                <h3 id="urgentTickets">0</h3>
+                <p>Tickets Urgents</p>
+            </div>
+        </div>
+    </div>
+</div>
+

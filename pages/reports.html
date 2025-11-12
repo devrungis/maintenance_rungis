@@ -1,0 +1,63 @@
+<div id="reports" class="content-page">
+    <div class="page-header">
+        <h1>Rapports et Statistiques</h1>
+        <div class="header-actions">
+            <button class="btn btn-secondary" onclick="generateReport('maintenance')">
+                <i class="fas fa-download"></i> Rapport Maintenance
+            </button>
+            <button class="btn btn-secondary" onclick="generateReport('repairs')">
+                <i class="fas fa-download"></i> Rapport Réparations
+            </button>
+        </div>
+    </div>
+
+    <div class="reports-grid">
+        <div class="report-section">
+            <h2>Statistiques des Coûts</h2>
+            <div class="chart-container">
+                <canvas id="costsChart"></canvas>
+            </div>
+        </div>
+        <div class="report-section">
+            <h2>Activité par Technicien</h2>
+            <div class="chart-container">
+                <canvas id="technicianChart"></canvas>
+            </div>
+        </div>
+        <div class="report-section">
+            <h2>Machines les Plus Maintenues</h2>
+            <div class="chart-container">
+                <canvas id="machinesChart"></canvas>
+            </div>
+        </div>
+        <div class="report-section">
+            <h2>Tendances Mensuelles</h2>
+            <div class="chart-container">
+                <canvas id="trendsChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="reports-summary">
+        <h2>Résumé des Performances</h2>
+        <div class="summary-grid">
+            <div class="summary-card">
+                <h3>Coût Total Maintenance</h3>
+                <div class="summary-value" id="totalMaintenanceCost">0€</div>
+            </div>
+            <div class="summary-card">
+                <h3>Coût Total Réparations</h3>
+                <div class="summary-value" id="totalRepairCost">0€</div>
+            </div>
+            <div class="summary-card">
+                <h3>Temps Moyen Réparation</h3>
+                <div class="summary-value" id="avgRepairTime">0h</div>
+            </div>
+            <div class="summary-card">
+                <h3>Disponibilité Machines</h3>
+                <div class="summary-value" id="machineAvailability">0%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
